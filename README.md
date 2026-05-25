@@ -8,6 +8,6 @@ A simple Python greeter.
 python greet.py --name Alice
 ```
 
-## Instalation
+## Installation
 
 No dependencies required — just Python 3.8+.
